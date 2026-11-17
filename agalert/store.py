@@ -37,19 +37,25 @@ class Store:
             r.label = "Previously reported" if r.key in self.data["seen"] else "New"
         return records
 
-    def record_run(self, run_utc: str, results, sent_date_et: str | None, send_result: str):
-        for res in results:
-            for r in res.records:
-                seen = self.data["seen"].setdefault(r.key, {**r.to_dict(), "first_seen_utc": run_utc})
-                seen["last_seen_utc"] = run_utc
-                seen.pop("label", None)
+    def record_run(self, run_utc: str, results, sent_date_et: str | None, send_result: str, delivered: bool):
+        """Always append to run history. Only mark items as reported (and move
+        the coverage window) when the summary was actually delivered, so a
+        failed send re-reports the same items as New next time."""
         self.data["runs"].append({
             "run_utc": run_utc,
             "sources": {res.name: {"status": res.status, "reason": res.reason, "items": len(res.records),
                                    "new": sum(1 for r in res.records if r.label == "New")}
                         for res in results},
             "send_result": send_result,
+            "delivered": delivered,
         })
+        if not delivered:
+            return
+        for res in results:
+            for r in res.records:
+                seen = self.data["seen"].setdefault(r.key, {**r.to_dict(), "first_seen_utc": run_utc})
+                seen["last_seen_utc"] = run_utc
+                seen.pop("label", None)
         self.data["last_run_utc"] = run_utc
         if sent_date_et:
             self.data["last_send_date_et"] = sent_date_et

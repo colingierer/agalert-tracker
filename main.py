@@ -103,12 +103,15 @@ def main(argv=None) -> int:
             msg_id = send_summary(cfg["email"], subject, body, pdf, os.path.basename(pdf_path),
                                   idempotency_key=f"agalert-{today_et}")
             send_result, sent_date = f"sent ({msg_id})", today_et
-        except Exception as exc:  # message only; never includes the key
-            send_result = f"send failed: {type(exc).__name__}: {str(exc)[:200]}"
+        except Exception as exc:  # status + API error body only; never headers or the key
+            status = getattr(exc, "status_code", None)
+            detail = getattr(exc, "body", None) or str(exc)
+            send_result = f"send failed: {type(exc).__name__} (HTTP {status}): {str(detail)[:400]}"
     print(f"Send: {send_result}")
 
     if not args.dry_run or args.save:
-        store.record_run(run_utc, results, sent_date, send_result)
+        store.record_run(run_utc, results, sent_date, send_result,
+                         delivered=sent_date is not None or args.dry_run)
         store.save()
         runlog.append(log_path, {
             "run_utc": run_utc, "run_et": now_et.isoformat(timespec="seconds"), "dry_run": args.dry_run,
