@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "seen": {
+    "msrc:KB5132061": {
+      "source": "MSRC Windows 11 26H2",
+      "product": "Windows 11 26H2",
+      "name": "KB5132061, build 10.0.26300.9974",
+      "release_date": "2026-11-10",
+      "severity": "Critical",
+      "source_url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5132061",
+      "retrieved": "2026-11-17T21:55:53+00:00",
+      "key": "msrc:KB5132061",
+      "note": "595 CVEs, 34 Critical (2026-Nov; also in 2026-Oct)",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "msrc:KB5132043": {
+      "source": "MSRC Windows 11 26H2",
+      "product": "Windows 11 26H2",
+      "name": "KB5132043, build 10.0.26300.9911",
+      "release_date": "2026-11-10",
+      "severity": "Critical",
+      "source_url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Nov",
+      "retrieved": "2026-11-17T21:55:53+00:00",
+      "key": "msrc:KB5132043",
+      "note": "596 CVEs, 34 Critical (2026-Nov; also in 2026-Oct)",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "msrc:KB5135385": {
+      "source": "MSRC Windows 11 26H2",
+      "product": "Windows 11 26H2",
+      "name": "KB5135385, build 10.0.26300.9968",
+      "release_date": "2026-11-10",
+      "severity": "Important",
+      "source_url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135385",
+      "retrieved": "2026-11-17T21:55:53+00:00",
+      "key": "msrc:KB5135385",
+      "note": "3 CVEs, 0 Critical (2026-Nov)",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "msrc:KB5127648": {
+      "source": "MSRC Windows 11 26H2",
+      "product": "Windows 11 26H2",
+      "name": "KB5127648, build 10.0.26300.9711",
+      "release_date": "2026-10-13",
+      "severity": "Critical",
+      "source_url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5127648",
+      "retrieved": "2026-11-17T21:55:53+00:00",
+      "key": "msrc:KB5127648",
+      "note": "1065 CVEs, 25 Critical (2026-Oct; also in 2026-Nov)",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "apple:iOS 27.2.1 and iPadOS 27.2.1|2026-11-09": {
+      "source": "Apple iOS 27",
+      "product": "iOS (iPhone)",
+      "name": "iOS 27.2.1 and iPadOS 27.2.1",
+      "release_date": "2026-11-09",
+      "severity": "Not stated",
+      "source_url": "https://support.apple.com/en-us/149715",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "apple:iOS 27.2.1 and iPadOS 27.2.1|2026-11-09",
+      "note": "",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "apple:iOS 27.2 and iPadOS 27.2|2026-10-26": {
+      "source": "Apple iOS 27",
+      "product": "iOS (iPhone)",
+      "name": "iOS 27.2 and iPadOS 27.2",
+      "release_date": "2026-10-26",
+      "severity": "Not stated",
+      "source_url": "https://support.apple.com/en-us/149230",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "apple:iOS 27.2 and iPadOS 27.2|2026-10-26",
+      "note": "",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "apple:iOS 27.1|2026-10-23": {
+      "source": "Apple iOS 27",
+      "product": "iOS (iPhone)",
+      "name": "iOS 27.1",
+      "release_date": "2026-10-23",
+      "severity": "Not stated",
+      "source_url": "https://support.apple.com/en-us/100100",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "apple:iOS 27.1|2026-10-23",
+      "note": "No published CVE entries",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "apple:iOS 27.0.1 and iPadOS 27.0.1|2026-09-28": {
+      "source": "Apple iOS 27",
+      "product": "iOS (iPhone)",
+      "name": "iOS 27.0.1 and iPadOS 27.0.1",
+      "release_date": "2026-09-28",
+      "severity": "Not stated",
+      "source_url": "https://support.apple.com/en-us/100100",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "apple:iOS 27.0.1 and iPadOS 27.0.1|2026-09-28",
+      "note": "No published CVE entries",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "apple:iOS 27 and iPadOS 27|2026-09-14": {
+      "source": "Apple iOS 27",
+      "product": "iOS (iPhone)",
+      "name": "iOS 27 and iPadOS 27",
+      "release_date": "2026-09-14",
+      "severity": "Not stated",
+      "source_url": "https://support.apple.com/en-us/149034",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "apple:iOS 27 and iPadOS 27|2026-09-14",
+      "note": "",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:158.0.8127.36/.37": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 158.0.8127.36/.37",
+      "release_date": "2026-11-17",
+      "severity": "Critical",
+      "source_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:158.0.8127.36/.37",
+      "note": "204 security fixes, 6 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:157.0.8103.78/.79": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 157.0.8103.78/.79",
+      "release_date": "2026-11-11",
+      "severity": "Critical",
+      "source_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01744469280.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:157.0.8103.78/.79",
+      "note": "83 security fixes, 5 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:157.0.8103.50/.51": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 157.0.8103.50/.51",
+      "release_date": "2026-11-09",
+      "severity": "High",
+      "source_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:157.0.8103.50/.51",
+      "note": "8 security fixes, 0 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:157.0.8103.38/.39": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 157.0.8103.38/.39",
+      "release_date": "2026-11-03",
+      "severity": "Critical",
+      "source_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:157.0.8103.38/.39",
+      "note": "212 security fixes, 7 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:156.0.8078.79/.80": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 156.0.8078.79/.80",
+      "release_date": "2026-10-29",
+      "severity": "Critical",
+      "source_url": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02107719452.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:156.0.8078.79/.80",
+      "note": "21 security fixes, 1 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:156.0.8078.73/.74": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 156.0.8078.73/.74",
+      "release_date": "2026-10-27",
+      "severity": "Critical",
+      "source_url": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:156.0.8078.73/.74",
+      "note": "52 security fixes, 4 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:156.0.8078.47/.48": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 156.0.8078.47/.48",
+      "release_date": "2026-10-20",
+      "severity": "Critical",
+      "source_url": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:156.0.8078.47/.48",
+      "note": "353 security fixes, 7 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:155.0.8059.84/.85": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 155.0.8059.84/.85",
+      "release_date": "2026-10-15",
+      "severity": "Critical",
+      "source_url": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_01886704284.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:155.0.8059.84/.85",
+      "note": "10 security fixes, 1 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    },
+    "chrome:155.0.8059.79/.80": {
+      "source": "Chrome Stable Desktop",
+      "product": "Google Chrome (desktop)",
+      "name": "Stable 155.0.8059.79/.80",
+      "release_date": "2026-10-13",
+      "severity": "Critical",
+      "source_url": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_01668083673.html",
+      "retrieved": "2026-11-17T21:56:01+00:00",
+      "key": "chrome:155.0.8059.79/.80",
+      "note": "37 security fixes, 7 Critical",
+      "first_seen_utc": "2026-11-17T21:55:53+00:00",
+      "last_seen_utc": "2026-11-17T21:55:53+00:00"
+    }
+  },
+  "runs": [
+    {
+      "run_utc": "2026-11-17T21:55:53+00:00",
+      "sources": {
+        "MSRC Windows 11 26H2": {
+          "status": "OK",
+          "reason": "",
+          "items": 4,
+          "new": 4
+        },
+        "Apple iOS 27": {
+          "status": "OK",
+          "reason": "",
+          "items": 5,
+          "new": 5
+        },
+        "Chrome Stable Desktop": {
+          "status": "OK",
+          "reason": "",
+          "items": 9,
+          "new": 9
+        }
+      },
+      "send_result": "send failed: MessageRejectedError: headers: {'content-type': 'application/json', 'content-length': '23', 'connection': 'keep-alive', 'date': 'Tue, 17 Nov 2026 21:56:03 GMT', 'apigw-requestid': 'HAUKCiCuIAMEPgg=', 'x-cache': 'Error from"
+    }
+  ],
+  "last_run_utc": "2026-11-17T21:55:53+00:00",
+  "last_send_date_et": null
+}
