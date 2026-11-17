@@ -1,0 +1,65 @@
+name: AgAlert daily summary
+
+# 7:00 a.m. Eastern = 12:00 UTC under EST (Nov-Mar) and 11:00 UTC under EDT (Mar-Nov).
+# Cron is UTC-only and has no DST awareness, so both hours are scheduled and
+# main.py --scheduled exits unless the current Eastern hour is 7. Only one of
+# the two fires in the 7 a.m. ET hour on any given day; state.json's
+# last_send_date_et blocks a second send on the same date regardless.
+on:
+  schedule:
+    - cron: "0 11 * * *"
+    - cron: "0 12 * * *"
+  workflow_dispatch: {}   # manual run (no hour check)
+
+permissions:
+  contents: write         # needed to commit state.json and run_log.jsonl
+
+concurrency:
+  group: agalert-daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run tracker
+        env:
+          AGENTMAIL_API_KEY: ${{ secrets.AGENTMAIL_API_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python main.py --scheduled
+          else
+            python main.py
+          fi
+
+      - name: Upload PDF
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: alert-summary-${{ github.run_id }}
+          path: out/*.pdf
+          if-no-files-found: ignore
+
+      - name: Commit state and run log
+        if: always()
+        run: |
+          git config user.name "agalert-bot"
+          git config user.email "agalert-bot@users.noreply.github.com"
+          git add state.json run_log.jsonl 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No state changes to commit."
+          else
+            git commit -m "AgAlert run $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
