@@ -2,13 +2,14 @@ name: AgAlert daily summary
 
 # 7:00 a.m. Eastern = 12:00 UTC under EST (Nov-Mar) and 11:00 UTC under EDT (Mar-Nov).
 # Cron is UTC-only and has no DST awareness, so both hours are scheduled and
-# main.py --scheduled exits unless the current Eastern hour is 7. Only one of
-# the two fires in the 7 a.m. ET hour on any given day; state.json's
-# last_send_date_et blocks a second send on the same date regardless.
+# main.py --scheduled exits unless the current Eastern hour is 7.
+# GitHub can delay or drop scheduled events, especially at the top of the
+# hour, so the job fires four times per hour at off-peak minutes; the first
+# one in the 7 a.m. ET hour sends, and state.json's last_send_date_et makes
+# the later ones exit without a second send.
 on:
   schedule:
-    - cron: "0 11 * * *"
-    - cron: "0 12 * * *"
+    - cron: "7,22,37,52 11,12 * * *"
   workflow_dispatch: {}   # manual run (no hour check)
 
 permissions:
@@ -24,6 +25,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest state.json, not the SHA from when a queued run was triggered
 
       - uses: actions/setup-python@v5
         with:
