@@ -1,15 +1,15 @@
 name: AgAlert daily summary
 
-# 7:00 a.m. Eastern = 12:00 UTC under EST (Nov-Mar) and 11:00 UTC under EDT (Mar-Nov).
-# Cron is UTC-only and has no DST awareness, so both hours are scheduled and
-# main.py --scheduled exits unless the current Eastern hour is 7.
-# GitHub can delay or drop scheduled events, especially at the top of the
-# hour, so the job fires four times per hour at off-peak minutes; the first
-# one in the 7 a.m. ET hour sends, and state.json's last_send_date_et makes
-# the later ones exit without a second send.
+# Target: 7:00 a.m. Eastern. Cron is UTC-only with no DST awareness, and
+# GitHub can delay scheduled events for hours or drop them, especially at the
+# top of the hour. So the job fires at :17 past every hour from 11:00 to
+# 16:00 UTC, which covers 7-11 a.m. ET under both EDT (UTC-4) and EST (UTC-5).
+# main.py --scheduled sends on the first run at or after 7:00 a.m. ET on an
+# Eastern date with no send yet; every other run skips and logs the reason
+# (too early, or already sent today). A late start still sends.
 on:
   schedule:
-    - cron: "7,22,37,52 11,12 * * *"
+    - cron: "17 11-16 * * *"
   workflow_dispatch: {}   # manual run (no hour check)
 
 permissions:

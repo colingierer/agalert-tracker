@@ -68,12 +68,13 @@ AGENTMAIL_API_KEY=your_key_here
 ```bash
 python main.py --dry-run          # build out/alert-summary-YYYY-MM-DD.pdf; no send; state untouched
 python main.py                    # fetch, build, send, save state.json + run_log.jsonl
-python main.py --scheduled        # same, but exits unless it is the 7 a.m. ET hour (used by Actions)
+python main.py --scheduled        # same, but skips before 7 a.m. ET or if already sent today (used by Actions)
+python main.py --dry-run --scheduled --now 2026-11-19T14:27:00-05:00   # test the schedule checks
 python main.py --dry-run --save --state out/test/state.json --log out/test/log.jsonl   # testing
 python main.py --config other.json  # alternate config
 ```
 
-Exit codes: `0` = sent, dry run, or skipped (duplicate or outside the hour);
+Exit codes: `0` = sent, dry run, or skipped (already sent today, or before 7 a.m. ET);
 `1` = send failed or PDF not one page; `2` = blocked recipient refused.
 
 ### Behaviors
@@ -97,11 +98,14 @@ Exit codes: `0` = sent, dry run, or skipped (duplicate or outside the hour);
 
 Cron runs in UTC with no daylight-saving awareness. 7:00 a.m. Eastern is
 **11:00 UTC during EDT** (March to November) and **12:00 UTC during EST**
-(November to March). The workflow schedules both (`0 11 * * *` and
-`0 12 * * *`), and `--scheduled` only proceeds when the current Eastern hour
-is 7. The result is one run at 7 a.m. ET all year with no manual edits.
-GitHub can start scheduled jobs late during busy periods. A job delayed past
-8:00 a.m. ET skips that day; use **Run workflow** to send manually.
+(November to March). GitHub can also start scheduled jobs hours late or drop
+them, especially at the top of the hour. So the workflow fires at :17 past
+every hour from 11:00 to 16:00 UTC (`17 11-16 * * *`), which covers 7-11
+a.m. ET all year. With `--scheduled`, the first run at or after 7:00 a.m. ET
+on an Eastern date with nothing sent yet does the send. A late start still
+sends; every other run skips. Each skip prints its reason, adds a notice to
+the Actions run page and job summary, and writes a `skipped` line to
+`run_log.jsonl`. Use **Run workflow** to send manually.
 
 After every run, the workflow commits `state.json` and `run_log.jsonl` back
 to the repo, so the next run compares against the last one instead of
@@ -125,3 +129,5 @@ artifact.
 each source's status, reason, attempts, item count, and new count; the
 new/critical totals; page count; omitted count; and the send result
 (`sent (<message id>)`, `dry run`, `send failed: ...`, `skipped`, or `refused`).
+Runs that end without sending (`skipped`, `refused`) log a shorter line with
+`trigger`, `result`, and a plain-language `reason`.
