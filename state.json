@@ -64,7 +64,7 @@
       "key": "apple:iOS 27.2.1 and iPadOS 27.2.1|2026-11-09",
       "note": "",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "apple:iOS 27.2 and iPadOS 27.2|2026-10-26": {
       "source": "Apple iOS 27",
@@ -77,7 +77,7 @@
       "key": "apple:iOS 27.2 and iPadOS 27.2|2026-10-26",
       "note": "",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "apple:iOS 27.1|2026-10-23": {
       "source": "Apple iOS 27",
@@ -90,7 +90,7 @@
       "key": "apple:iOS 27.1|2026-10-23",
       "note": "No published CVE entries",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "apple:iOS 27.0.1 and iPadOS 27.0.1|2026-09-28": {
       "source": "Apple iOS 27",
@@ -103,7 +103,7 @@
       "key": "apple:iOS 27.0.1 and iPadOS 27.0.1|2026-09-28",
       "note": "No published CVE entries",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "apple:iOS 27 and iPadOS 27|2026-09-14": {
       "source": "Apple iOS 27",
@@ -116,7 +116,7 @@
       "key": "apple:iOS 27 and iPadOS 27|2026-09-14",
       "note": "",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "chrome:158.0.8127.36/.37": {
       "source": "Chrome Stable Desktop",
@@ -129,7 +129,7 @@
       "key": "chrome:158.0.8127.36/.37",
       "note": "204 security fixes, 6 Critical",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "chrome:157.0.8103.78/.79": {
       "source": "Chrome Stable Desktop",
@@ -142,7 +142,7 @@
       "key": "chrome:157.0.8103.78/.79",
       "note": "83 security fixes, 5 Critical",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "chrome:157.0.8103.50/.51": {
       "source": "Chrome Stable Desktop",
@@ -155,7 +155,7 @@
       "key": "chrome:157.0.8103.50/.51",
       "note": "8 security fixes, 0 Critical",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "chrome:157.0.8103.38/.39": {
       "source": "Chrome Stable Desktop",
@@ -168,7 +168,7 @@
       "key": "chrome:157.0.8103.38/.39",
       "note": "212 security fixes, 7 Critical",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "chrome:156.0.8078.79/.80": {
       "source": "Chrome Stable Desktop",
@@ -181,7 +181,7 @@
       "key": "chrome:156.0.8078.79/.80",
       "note": "21 security fixes, 1 Critical",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "chrome:156.0.8078.73/.74": {
       "source": "Chrome Stable Desktop",
@@ -194,7 +194,7 @@
       "key": "chrome:156.0.8078.73/.74",
       "note": "52 security fixes, 4 Critical",
       "first_seen_utc": "2026-11-17T22:32:03+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "chrome:156.0.8078.47/.48": {
       "source": "Chrome Stable Desktop",
@@ -246,7 +246,7 @@
       "key": "chrome:158.0.8127.88/.89",
       "note": "No security fixes listed",
       "first_seen_utc": "2026-11-23T22:43:52+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     },
     "chrome:158.0.8127.107/.108": {
       "source": "Chrome Stable Desktop",
@@ -259,7 +259,7 @@
       "key": "chrome:158.0.8127.107/.108",
       "note": "229 security fixes, 21 Critical",
       "first_seen_utc": "2026-12-03T13:34:50+00:00",
-      "last_seen_utc": "2026-12-05T19:22:43+00:00"
+      "last_seen_utc": "2026-12-06T19:22:47+00:00"
     }
   },
   "runs": [
@@ -687,8 +687,33 @@
       },
       "send_result": "sent (<010001a247a8aa60-5cdde265-91bf-411b-89ea-a841ff9bc831-000000@email.amazonses.com>)",
       "delivered": true
+    },
+    {
+      "run_utc": "2026-12-06T19:22:47+00:00",
+      "sources": {
+        "MSRC Windows 11 26H2": {
+          "status": "FAILED",
+          "reason": "no data found",
+          "items": 0,
+          "new": 0
+        },
+        "Apple iOS 27": {
+          "status": "OK",
+          "reason": "",
+          "items": 5,
+          "new": 0
+        },
+        "Chrome Stable Desktop": {
+          "status": "OK",
+          "reason": "",
+          "items": 8,
+          "new": 0
+        }
+      },
+      "send_result": "sent (<010001a24ccf163f-b79de7b6-a4c9-4d63-bbec-b81065d12044-000000@email.amazonses.com>)",
+      "delivered": true
     }
   ],
-  "last_run_utc": "2026-12-05T19:22:43+00:00",
-  "last_send_date_et": "2026-12-05"
+  "last_run_utc": "2026-12-06T19:22:47+00:00",
+  "last_send_date_et": "2026-12-06"
 }
